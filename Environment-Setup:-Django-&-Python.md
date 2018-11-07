@@ -1,11 +1,11 @@
-## Prerequisites:
+## Prerequisites
 
 
-## Windows:
+## Windows
 
 
-## OSX:
+## OSX
 
 
-## Notes:
+## Notes
 
