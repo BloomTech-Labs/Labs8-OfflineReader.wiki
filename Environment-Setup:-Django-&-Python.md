@@ -1,11 +1,11 @@
 ## Prerequisites
+Windows 10 Professional, Enterprise, Server 2016, or Linux with a CPU supporting virtualization features OR Mac OSX 10.11+
 
-
-## Windows
-
-
-## OSX
-
+## Setting up Python and Django
+1. Get the latest version of Python at https://www.python.org/downloads/ or with your operating system’s package manager. You can verify that Python is installed by typing python from your shell.
+2. [Setup local PostgreSQL environment](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Setting-up-a-PostgreSQL-database-for-local-testing)
+3. Install django: https://docs.djangoproject.com/en/2.1/topics/install/#installing-official-release
+4. That's it!
 
 ## Notes
 
