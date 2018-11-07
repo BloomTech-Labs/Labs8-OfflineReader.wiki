@@ -1,3 +1,6 @@
+## Prerequisites
+1. Windows 10 Professional with a CPU supporting virtualization features OR Mac OSX 10.11
+
 ## Setting up a local PostgreSQL test environment
 1. Sign up for Docker and download Docker Desktop: https://www.docker.com/products/docker-desktop
 1. Once docker is installed, run the following command to download the postgres container template. 
