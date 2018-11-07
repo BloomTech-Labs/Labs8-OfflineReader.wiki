@@ -1,25 +1,27 @@
 ## Prerequisites
-1. Windows 10 Professional, Enterprise, Server 2016, or Linux with a CPU supporting virtualization features OR Mac OSX 10.11+
+1. Windows 10 Professional, Enterprise, Server 2016 with a CPU supporting virtualization features OR Mac OSX 10.11+
+1. When running in Windows, you'll need to run an Administrator command prompt or powershell prompt for the docker commands. You can do this by right-clicking the Windows icon in the taskbar, then selecting 'Command Prompt (Admin)' or `Windows Powershell (Admin)'.
 
 ## Setting up a local PostgreSQL test environment
 1. Sign up for Docker and download Docker Desktop: https://www.docker.com/products/docker-desktop
 1. Once docker is installed, run the following command to download the postgres container template. 
     * `docker pull postgres:10-alpine`
-1. Download and install pgAdmin 4: https://www.pgadmin.org/download/
+1. Download and install pgAdmin 4 for Windows (exe) or OS X (dmg): https://www.pgadmin.org/download/
 1. Run the following command to create a postgres container, replacing 'mysecretpassword' with an arbitrary password to connect to postgres with.
     * `docker run --name anywhere-postgres --publish 5432:5432 -e POSTGRES_PASSWORD=mysecretpassword -d postgres:10-alpine`
-        * 'docker run': Runs a process in an isolated container.
-        * '--name': Designates the container's name.
-        * '--publish': Maps an external port to an internal port in the container. Without this, the container will have no external access.
-        * '-e': Allows you to set environmental variables published by the container. The environmental variables are created during container template creation.
-        * '-d': Daemonizes the container, causing it to run as a background process.
-        * 'postgres:10-alpine': Defines the container template to use for the container.
+        * _Breakdown of the command_
+            * 'docker run': Runs a process in an isolated container.
+            * '--name': Designates the container's name.
+            * '--publish': Maps an external port to an internal port in the container. Without this, the container will have no external access.
+            * '-e': Allows you to set environmental variables published by the container. The environmental variables are created during container template creation.
+            * '-d': Daemonizes the container, causing it to run as a background process.
+            * 'postgres:10-alpine': Defines the container template to use for the container.
 1. Run the command `docker ps` to list out the current running containers on your system. Verify that the 'anywhere-postgres' containers STATUS is listed as up.
 1. Start pgAdmin, right-click on 'Servers' in the left pane, then select 'Create > Server...'
 1. Under the General tab, give the server a memorable name, like 'anywhere-postgres'.
 1. Under the Connection tab, set 'Host name/address' to 'localhost', and 'Password' to the 'mysecretpassword' password you set while creating the postgres container with Docker.
-1. Click 'Save'
-1. Right-click the new server and select 'Connect Server'. You'll be prompted for the 'mysecretpassword' password.
+1. Click 'Save'. You'll be prompted for the 'mysecretpassword' password.
+1. You have now verified that your copy of PostgreSQL is running and accepting connections! You can connect to postgres from other apps with the username 'postgres' and the password you set above.
 
 ## Notes
 ### General notes
