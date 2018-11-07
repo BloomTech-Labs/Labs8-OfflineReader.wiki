@@ -1,5 +1,5 @@
 ## Prerequisites
-1. Windows 10 Professional with a CPU supporting virtualization features OR Mac OSX 10.11 OR a Linux distribution with a CPU that supports virtualization features
+1. Windows 10 Professional, Windows Server 2016, or Linux with a CPU supporting virtualization features OR Mac OSX 10.11+
 
 ## Setting up a local PostgreSQL test environment
 1. Sign up for Docker and download Docker Desktop: https://www.docker.com/products/docker-desktop
