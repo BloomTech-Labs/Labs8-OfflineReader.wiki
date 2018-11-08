@@ -1,3 +1,7 @@
+## Testing
+- [FSW frontend](https://upbeat-shockley-073b78.netlify.com/)
+- [FSW backend](https://likjshfiljsundiclues.herokuapp.com)
+
 ## Tooling
 - [Environment Setup: React & Redux](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Environment-Setup:-React-&-Redux)
 - [Environment Setup: Django & Python](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Environment-Setup:-Django-&-Python)
