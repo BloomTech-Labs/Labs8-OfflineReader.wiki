@@ -1,6 +1,7 @@
-`//// General flow:`
-`// Front end (web/ios) generates article object in with url -> sends url to scraper to do its thing -> scraper returns json -> front end defines the rest of the article object json from the respective scraper json and updates the database with the completed article object.`
-`//When loading up saved articles, the front end determines which article json to render based on whether its the cards view, or if a specific article is clicked (full view).`
+# General flow:
+Front end (web/ios) generates article object in with url -> sends url to scraper to do its thing -> scraper returns json -> front end defines the rest of the article object json from the respective scraper json and updates the database with the completed article object.
+
+When loading up saved articles, the front end determines which article json to render based on whether its the cards view, or if a specific article is clicked (full view).
 
 `{`
   `"articles": {`
