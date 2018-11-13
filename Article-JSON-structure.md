@@ -4,7 +4,7 @@ Front end (web/ios) generates article object in with url -> sends url to scraper
 When loading up saved articles, the front end determines which article json to render based on whether its the cards view, or if a specific article is clicked (full view).
 
 `{`
-  `"articles": {`
+      `"articles": {`
       `{`
         `"id": 1, `
         `"url": "",`
