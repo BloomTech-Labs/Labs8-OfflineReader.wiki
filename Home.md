@@ -8,8 +8,8 @@
 - [Environment Setup: Swift & Xcode](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Environment-Setup:-Swift-&-Xcode)
 - [Setting up a PostgreSQL database for local testing](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Setting-up-a-PostgreSQL-database-for-local-testing)
 
-## Article JSON structure
-- 
+## JSON structure
+- [Articles](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Article-JSON-structure)
 
 ## Style Guides
 
