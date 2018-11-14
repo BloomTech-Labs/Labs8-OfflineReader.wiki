@@ -1,0 +1,21 @@
+### /api/rest-auth/login/
+
+POST
+`{ "username": "", "password": "" }`
+returns:
+`{ "key": "some-string" }`
+
+### /api/rest-auth/logout/
+
+Deletes token
+POST
+Header
+Authorization: Token <key>
+
+### /api/rest-auth/registration/
+
+POST
+`{ "username": "", "email": "", "password1": "", "password2": "" }`
+registers and logins user
+returns:
+`{ "key": "some-string" }`
