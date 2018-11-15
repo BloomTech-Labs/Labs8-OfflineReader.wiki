@@ -1,6 +1,6 @@
 ## Prerequisites
 1. Do not have PostgreSQL already installed. This guide assumes that it will be setting up the postgres container on the default port.
-1. Windows 10 Professional, Enterprise, Server 2016 with a CPU supporting virtualization features OR Mac OSX 10.11+
+1. Windows 10 Professional, Enterprise, or Server 2016 with a CPU supporting virtualization features OR Mac OSX 10.11+
 1. When running in Windows, you'll need to run an Administrator command prompt or powershell prompt for the docker commands. You can do this by right-clicking the Windows icon in the taskbar, then selecting 'Command Prompt (Admin)' or `Windows Powershell (Admin)'.
 
 ## Setting up a local PostgreSQL test environment
