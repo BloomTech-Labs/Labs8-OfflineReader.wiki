@@ -22,7 +22,7 @@
 1. Under the General tab, give the server a memorable name, like 'anywhere-postgres'.
 1. Under the Connection tab, set 'Host name/address' to 'localhost'.
 1. Click 'Save'. You'll be prompted for the 'mysecretpassword' password you set while creating the postgres container with Docker.
-1. You have now verified that your copy of PostgreSQL is running and accepting connections! You can connect to postgres from other apps with the hostname 'localhost', the username 'postgres', and the password you set above.
+1. You have now verified that your copy of PostgreSQL is running and accepting connections! You can connect to postgres from other apps with the hostname 'localhost', the username 'postgres', the password you set above, and the default database 'postgres'.
 
 ## Notes
 ### General notes
