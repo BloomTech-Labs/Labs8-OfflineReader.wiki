@@ -29,4 +29,4 @@ A modern operating system that supports Python 3.5+.
 1. That's it! The Django app is up and running on your machine, and you can do cursory testing against it as you update your code!
 
 ## Notes
-1. When changes are made to the underlying database structure, such as new and/or changed tables, you may need to perform operations on the database which are outside the scope of this document, up to and including dropping all the tables, performing a new Django migration, and recreating a new superuser. Development data is inherently fragile.
+1. When changes are made to the underlying database structure, such as new and/or changed table schema, you may need to perform operations on the database which are outside the scope of this document, up to and including dropping all the tables, performing a new Django migration, and recreating a new superuser. Development data is inherently fragile.
