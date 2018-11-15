@@ -1,21 +1,47 @@
-### /api/rest-auth/login/
+### POST /api/rest-auth/login/
 
-POST
-`{ "username": "", "password": "" }`
-returns:
+**Body**  
+`{ "username": "", "password": "" }`  
+**returns:**  
 `{ "key": "some-string" }`
 
-### /api/rest-auth/logout/
+### POST /api/rest-auth/logout/
 
-Deletes token
-POST
-Header
-Authorization: Token <key>
+Deletes token  
+**Header**   
+Authorization: "Token key"
 
-### /api/rest-auth/registration/
+### POST /api/rest-auth/registration/
 
-POST
-`{ "username": "", "email": "", "password1": "", "password2": "" }`
-registers and logins user
-returns:
+**Body**  
+`{ "username": "", "email": "", "password1": "", "password2": "" }`  
+registers and logins user  
+  
+**returns**  
 `{ "key": "some-string" }`
+
+### GET /api/rest-auth/user/
+
+**returns**  
+`{ "pk": integer, "username": "", "email": "", "first_name": "", "last_name": "" }`
+
+### PUT /api/rest-auth/user/
+
+**Header**   
+Authorization: "Token key"   
+**Body**   
+`{ "username": "", "first_name": "", "last_name": "" }`
+
+### POST /api/rest-auth/password/change/
+
+**Header**  
+Authorization: "Token key"  
+**Body**  
+`{ "new_password1": "", "new_password2": "" }`  
+Returns the success/fail message
+Logout all sessions after password change. Need to look into keeping current session after password change.
+
+### POST /rest-auth/facebook/
+
+**Body** (Only one is required, access_token or code)  
+`{"access_token", "code"}`  
