@@ -24,6 +24,7 @@ A modern operating system that supports Python 3.5+.
 1. [Setup a local PostgreSQL environment](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Setting-up-a-PostgreSQL-database-for-local-testing)
 1. Once you've verified you can connect to the local PostgreSQL RDBMS container with pgadmin, you will need to do a Django migration to populate the needed tables for the app. Run `python manage.py migrate` from the pipenv shell to kick this off.
 1. Once the migration is complete, you will need to set up an initial super user to log into the Django admin panel with. In the pipenv shell, run `python manage.py createsuperuser`. You will be prompted for user details.
+1. Copy the contents of `backend/env.template` to a file named `.env` in the same directory. Update the settings accordingly.
 1. From the pipenv shell, run `python manage.py runserver` to start up the development server. You can connect to it by browsing to `localhost:8000`
 1. That's it! The Django app is up and running on your machine, and you can do cursory testing against it as you update your code!
 
