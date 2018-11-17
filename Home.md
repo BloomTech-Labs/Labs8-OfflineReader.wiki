@@ -1,6 +1,7 @@
 ## Testing
 - [FSW frontend](https://anywhere-reader-test.netlify.com/)
 - [FSW backend](https://anywhere-reader-test.herokuapp.com)
+    - `heroku git:clone -a radiant-harbor-75417`
 
 ## Tooling
 - [Environment Setup: React & Redux](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Environment-Setup:-React-&-Redux)
