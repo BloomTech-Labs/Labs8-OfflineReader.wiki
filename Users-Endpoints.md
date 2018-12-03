@@ -1,6 +1,6 @@
 ### POST /convert/
 **Body**  
-`{"token": "<facebook-access-token>"  
+`{"token": "<facebook-access-token>"`  
 **returns**  
 `{  
     "access_token": "<access_token>",  
