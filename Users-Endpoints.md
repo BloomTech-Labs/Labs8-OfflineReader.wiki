@@ -1,14 +1,14 @@
 ### POST /convert/
-**Body**
+**Body**  
 `{"token": "<facebook-access-token>"
-**returns**
+**returns**  
 `{
     "access_token": "<access_token>",
     "expires_in": 36000,
     "token_type": "Bearer",
     "scope": "read write",
     "refresh_token": "<refresh_token>"
-}`
+}`  
 
 ### POST /api/rest-auth/login/
 
