@@ -20,3 +20,5 @@
 
 ## Style Guides
 
+## Offline storage
+- IndexedDB framework being used is [LocalForage](https://localforage.github.io/localForage)
