@@ -10,20 +10,20 @@
     "refresh_token": "<refresh_token>"  
 }`  
 
-### POST /api/rest-auth/login/
+### POST /auth/rest/login/
 
 **Body**  
 `{ "username": "", "password": "" }`  
 **returns:**  
 `{ "key": "some-string" }`
 
-### POST /api/rest-auth/logout/
+### POST /auth/rest/logout/
 
 Deletes token  
 **Header**   
 Authorization: "Token key"
 
-### POST /api/rest-auth/registration/
+### POST /auth/rest/registration/
 
 **Body**  
 `{ "username": "", "email": "", "password1": "", "password2": "" }`  
@@ -32,19 +32,19 @@ registers and logins user
 **returns**  
 `{ "key": "some-string" }`
 
-### GET /api/rest-auth/user/
+### GET /auth/rest/user/
 
 **returns**  
 `{ "pk": integer, "username": "", "email": "", "first_name": "", "last_name": "" }`
 
-### PUT /api/rest-auth/user/
+### PUT /auth/rest/user/
 
 **Header**   
 Authorization: "Token key"   
 **Body**   
 `{ "username": "", "first_name": "", "last_name": "" }`
 
-### POST /api/rest-auth/password/change/
+### POST /auth/rest/password/change/
 
 **Header**  
 Authorization: "Token key"  
