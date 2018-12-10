@@ -1,4 +1,4 @@
-### POST /convert_token/
+### POST /auth/convert_token/
 **Body**  
 `{"token": "<facebook-access-token>"`  
 **returns**  
