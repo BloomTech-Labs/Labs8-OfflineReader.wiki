@@ -53,7 +53,4 @@ Authorization: "Token key"
 Returns the success/fail message
 Logout all sessions after password change. Need to look into keeping current session after password change.
 
-### POST /rest-auth/facebook/
 
-**Body** (Only one is required, access_token or code)  
-`{"access_token", "code"}`  
