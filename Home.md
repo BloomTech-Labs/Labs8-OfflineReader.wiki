@@ -23,3 +23,4 @@
 ## Offline storage
 - IndexedDB framework being used is [LocalForage](https://localforage.github.io/localForage)
 - [LocalForage usage](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/LocalForage-usage)
+- [Saveoffline api usage](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Saveoffline-API-usage)
