@@ -1,7 +1,6 @@
 ## Testing
-- [FSW frontend](https://anywhere-reader-test.netlify.com/)
-- [FSW backend](https://anywhere-reader-test.herokuapp.com)
-    - `heroku git:remote -a radiant-harbor-75417`
+- [Manually Testing The Web Client](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Manually-Testing-The-Web-Client)
+
 
 ## Tooling
 - [Environment Setup: React & Redux](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Environment-Setup:-React-&-Redux)
@@ -9,16 +8,16 @@
 - [Environment Setup: Swift & Xcode](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Environment-Setup:-Swift-&-Xcode)
 - [Setting up a PostgreSQL database for local testing](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Setting-up-a-PostgreSQL-database-for-local-testing)
 
+
 ## JSON structure
 - [Articles](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Article-JSON-structure)
 
 
 ## API Endpoints
 
-- [Users](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Users-Endpoints) (endpoints)
+- [Users](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Users-Endpoints)(endpoints)
 - /api/scrape/ POST url returns new article JSON object
 
-## Style Guides
 
 ## Offline storage
 - IndexedDB framework being used is [LocalForage](https://localforage.github.io/localForage)
