@@ -32,7 +32,7 @@
 1. Log in to the Stripe admin panel and confirm the order was *not* successful.
 
 # Manually Testing The API endpoints
-- [API endpoint documentation](https://link.to.api.documentation)
+- [API endpoint documentation](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/API-Endpoints)
 - The API endpoints can be manually tested by using Postman, Curl, or other tools that allow you to use standard HTTP verbs to send various requests.
 - Be sure to test any adjacent endpoints that you make changes to. Examples:
   - When making changes to /api/pages/, be sure to test /auth/rest/user/ and /api/scrape/, as the pages_article table has a foreign key pointing to user_CustomUser and /api/scrape/ relies on /api/pages/ accepting specific properties when submitting a new article.
