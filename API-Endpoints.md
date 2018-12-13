@@ -7,5 +7,5 @@
 ## [/auth/](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Auth)
 - Entrypoint for authentication and authorization based endpoints
 
-## /api/
+## [/api/](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/API)
 - Entrypoint for Anywhere Reader feature endpoints
