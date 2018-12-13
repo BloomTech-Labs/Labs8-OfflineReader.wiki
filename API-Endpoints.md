@@ -4,7 +4,7 @@
 ## /admin/
 - The Django administration panel.
 
-## [/auth/](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Users-Endpoints)
+## [/auth/](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Auth-Endpoints)
 - Entrypoint for authentication and authorization based endpoints
 
 ## /api/
