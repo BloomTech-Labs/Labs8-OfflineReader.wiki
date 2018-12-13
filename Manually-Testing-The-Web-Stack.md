@@ -1,3 +1,4 @@
+# Manually Testing The Web Client
 - Each section assumes that you have cleanly loaded the webpage and are starting from Home.
 
 ## Navigation
@@ -29,3 +30,10 @@
 1. Log into the Stripe admin panel and confirm the order was successful for the amount selected on the Subscribe page.
 1. Fill in the test card data provided byt Stripe, but make subtle changes, like changing one of the digits for the CC number. This should display a message about the invalid input and not let you actually submit the order.
 1. Log in to the Stripe admin panel and confirm the order was *not* successful.
+
+# Manually Testing The API endpoints
+- [API endpoint documentation](https://link.to.api.documentation)
+- The API endpoints can be manually tested by using Postman, Curl, or other tools that allow you to use standard HTTP verbs to send various requests.
+- Be sure to test any adjacent endpoints that you make changes to. Examples:
+  - When making changes to /api/pages/, be sure to test /auth/rest/user/ and /api/scrape/, as the pages_article table has a foreign key pointing to user_CustomUser and /api/scrape/ relies on /api/pages/ accepting specific properties when submitting a new article.
+  - /api/scraper/ relies on the /auth/rest/user/ endpoint to fetch the current user ID, and relies on the properties of the JSON object submitted to /api/pages/ to be structured a specific way.
