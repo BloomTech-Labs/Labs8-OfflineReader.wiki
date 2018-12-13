@@ -13,9 +13,9 @@
 - [Articles](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Article-JSON-structure)
 
 
-## API Endpoints
+## [API Endpoints](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/API-Endpoints)
 
-- [Users](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Users-Endpoints)(endpoints)
+- [Users](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Users-Endpoints)
 - /api/scrape/ POST url returns new article JSON object
 
 
