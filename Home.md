@@ -1,3 +1,7 @@
+## Code Bases
+- [Security](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Security)
+
+
 ## Testing
 - [Manually Testing The Web Stack](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Manually-Testing-The-Web-Stack)
 
