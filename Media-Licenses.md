@@ -1,7 +1,8 @@
 ### Web client
 - [Web client background image](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/blob/master/frontend/src/assets/pexels-photo-904616.jpg) ([License](https://www.pexels.com/photo-license/))
-- [Anywhere Reader icon](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/blob/master/frontend/public/favicon.ico) ([MIT license per Guidelines document](https://docs.google.com/document/d/1KBLXucApsCGYJ2p1jIRjf7sgpsJKtFQhmnBK3LK3w6c/edit))
+- Anywhere Reader icon [1](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/blob/master/frontend/public/favicon.ico), [2](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/blob/master/frontend/src/assets/AnywhereReaderLogo.svg) ([MIT license per Guidelines document](https://docs.google.com/document/d/1KBLXucApsCGYJ2p1jIRjf7sgpsJKtFQhmnBK3LK3w6c/edit))
 - [Hamburger menu icon](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/blob/master/frontend/src/assets/hamburger.svg) ([MIT license per Guidelines document](https://docs.google.com/document/d/1KBLXucApsCGYJ2p1jIRjf7sgpsJKtFQhmnBK3LK3w6c/edit))
+- [Facebook logo](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/blob/master/frontend/src/assets/f-ogo_RGB_HEX-58.svg) ([License](https://en.facebookbrand.com/assets/f-logo/?audience=landing))
 ### iOS
 - [Anywhere Reader icon](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/tree/master/ios/Anywhere%20Reader/Anywhere%20Reader/Resources/Assets.xcassets/AppIcon.appiconset) ([MIT license per Guidelines document](https://docs.google.com/document/d/1KBLXucApsCGYJ2p1jIRjf7sgpsJKtFQhmnBK3LK3w6c/edit))
 - [Brightness Smaller icon](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/tree/master/ios/Anywhere%20Reader/Anywhere%20Reader/Resources/Assets.xcassets/brightness%20smaller.imageset) ([License](https://icons8.com/license/))
