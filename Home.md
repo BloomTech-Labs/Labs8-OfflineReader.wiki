@@ -1,5 +1,6 @@
 ## Code Bases
 - [Security](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Security)
+- [Media Licenses](https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Media-Licenses)
 
 
 ## Testing
